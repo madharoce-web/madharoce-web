@@ -14,6 +14,7 @@
 
 - Computer Science Student @ UdA | Secure Embedded Systems & Cryptology
 - Founder of [Aula Mada](https://aulamada.com)
+- Portfolio: [migueldeharo.pages.dev](https://migueldeharo.pages.dev)
 
 ---
 
